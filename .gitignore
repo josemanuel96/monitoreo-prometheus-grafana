@@ -1,0 +1,15 @@
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.log
+
+# Docker (opcional)
+*.env
+
+# Grafana (si luego agregas persistencia)
+grafana-data/
+
+# Otros
+node_modules/
